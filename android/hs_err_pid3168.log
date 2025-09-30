@@ -1,0 +1,264 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_IN_PAGE_ERROR (0xc0000006) at pc=0x00007fff7d631759, pid=3168, tid=13740
+#
+# JRE version:  (17.0.13+11) (build )
+# Java VM: OpenJDK 64-Bit Server VM (17.0.13+11-LTS, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, windows-amd64)
+# Problematic frame:
+# C  [VCRUNTIME140.dll+0x11759]
+#
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew org.gradle.wrapper.GradleWrapperMain app:installDebug -PreactNativeDevServerPort=8081
+
+Host: Intel(R) Core(TM) i7-4600M CPU @ 2.90GHz, 4 cores, 11G,  Windows 10 , 64 bit Build 19041 (10.0.19041.3636)
+Time: Thu Aug  7 01:15:03 2025 Pakistan Standard Time elapsed time: 0.080943 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread is native thread
+
+Stack: [0x0000007ef0500000,0x0000007ef0600000],  sp=0x0000007ef05ff040,  free space=1020k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+C  [VCRUNTIME140.dll+0x11759]
+V  [jvm.dll+0x6aa373]
+V  [jvm.dll+0x6a9047]
+V  [jvm.dll+0x6a8bf0]
+V  [jvm.dll+0x370a47]
+V  [jvm.dll+0x7ef661]
+V  [jvm.dll+0x3f70ef]
+V  [jvm.dll+0x3f8c21]
+C  [jli.dll+0x52a0]
+C  [ucrtbase.dll+0x21bb2]
+C  [KERNEL32.DLL+0x17344]
+C  [ntdll.dll+0x526b1]
+
+
+siginfo: EXCEPTION_IN_PAGE_ERROR (0xc0000006), writing address 0x00000272cf730000
+
+
+Registers:
+RAX=0x0000000000000000, RBX=0x00000272cf730000, RCX=0x0000000000010000, RDX=0x0000000000000000
+RSP=0x0000007ef05ff040, RBP=0x00000272d1770b00, RSI=0x00000272cf559280, RDI=0x00000272cf730000
+R8 =0x0000000000010000, R9 =0x00000272cf730000, R10=0x00007fff7d620000, R11=0x0000000000000000
+R12=0x0000000000000001, R13=0x00007fff30ef2880, R14=0x00000272cf532e50, R15=0x0000000000010000
+RIP=0x00007fff7d631759, EFLAGS=0x0000000000010202
+
+
+Top of Stack: (sp=0x0000007ef05ff040)
+0x0000007ef05ff040:   0000000000000000 00007fff30bca373
+0x0000007ef05ff050:   00000272d1770b00 00000272cf559280
+0x0000007ef05ff060:   00000272cf559280 0000000000000170
+0x0000007ef05ff070:   0000000000010000 0000007ef05ff090
+0x0000007ef05ff080:   0000007ef05ff310 0000000000000104
+0x0000007ef05ff090:   0000000000000103 00000272d1770b04
+0x0000007ef05ff0a0:   0000000000000101 0000000000000004
+0x0000007ef05ff0b0:   00000272cf520000 0000007ef05ff179
+0x0000007ef05ff0c0:   0000000000000002 00007fff9151b3c7
+0x0000007ef05ff0d0:   00000272cf4b0000 0000007e00000000
+0x0000007ef05ff0e0:   0000000000000014 00007fff00000000
+0x0000007ef05ff0f0:   00000272005c3a43 00007fff00000000
+0x0000007ef05ff100:   0000000200000080 00007fff00000000
+0x0000007ef05ff110:   0000000000007ecc 00007fff9165a540
+0x0000007ef05ff120:   0000000200000000 0000000000000000
+0x0000007ef05ff130:   0000000000000000 00000000fa29a520
+0x0000007ef05ff140:   d529082400000000 0000000000000000
+0x0000007ef05ff150:   0000000000110022 0000000000000009
+0x0000007ef05ff160:   00000272cf53e400 00000272cf4b0000
+0x0000007ef05ff170:   0000000000000000 00007fff91510b31
+0x0000007ef05ff180:   0000027200000000 00000272cf4b0e40
+0x0000007ef05ff190:   000000000010000a 00000272cf4b0000
+0x0000007ef05ff1a0:   00007fff30b65220 0000007ef05ff878
+0x0000007ef05ff1b0:   00007fff30ef2880 0000000000000001
+0x0000007ef05ff1c0:   0000007ef05ff280 0000000000000008
+0x0000007ef05ff1d0:   0000000000000000 00007fff9151b86b
+0x0000007ef05ff1e0:   00000000001f0047 0000000000000011
+0x0000007ef05ff1f0:   00000272cf53e4c0 00007fff8ed00000
+0x0000007ef05ff200:   0000007ef05ff280 00007fff30b9a6fb
+0x0000007ef05ff210:   0000000000000000 00000272cf4b0f00
+0x0000007ef05ff220:   0000007ef05ff2b0 00000272cf4b0000
+0x0000007ef05ff230:   00000272cf4b02ac 00007fff30b99078 
+
+Instructions: (pc=0x00007fff7d631759)
+0x00007fff7d631659:   0f 10 44 11 f0 48 83 e9 10 49 83 e8 10 f6 c1 0f
+0x00007fff7d631669:   74 18 4c 8b c9 48 83 e1 f0 0f 10 c8 0f 10 04 11
+0x00007fff7d631679:   41 0f 11 09 4c 8b c1 4c 2b c0 4d 8b c8 49 c1 e9
+0x00007fff7d631689:   07 74 71 0f 29 01 eb 16 66 66 66 66 66 66 66 0f
+0x00007fff7d631699:   1f 84 00 00 00 00 00 0f 29 41 10 0f 29 09 0f 10
+0x00007fff7d6316a9:   44 11 f0 0f 10 4c 11 e0 48 81 e9 80 00 00 00 0f
+0x00007fff7d6316b9:   29 41 70 0f 29 49 60 0f 10 44 11 50 0f 10 4c 11
+0x00007fff7d6316c9:   40 49 ff c9 0f 29 41 50 0f 29 49 40 0f 10 44 11
+0x00007fff7d6316d9:   30 0f 10 4c 11 20 0f 29 41 30 0f 29 49 20 0f 10
+0x00007fff7d6316e9:   44 11 10 0f 10 0c 11 75 ae 0f 29 41 10 49 83 e0
+0x00007fff7d6316f9:   7f 0f 28 c1 4d 8b c8 49 c1 e9 04 74 1a 66 66 0f
+0x00007fff7d631709:   1f 84 00 00 00 00 00 0f 11 01 48 83 e9 10 0f 10
+0x00007fff7d631719:   04 11 49 ff c9 75 f0 49 83 e0 0f 74 03 0f 11 10
+0x00007fff7d631729:   0f 11 01 c3 cc cc cc cc cc cc cc cc cc 66 66 0f
+0x00007fff7d631739:   1f 84 00 00 00 00 00 cc cc cc cc cc cc 66 66 0f
+0x00007fff7d631749:   1f 84 00 00 00 00 00 57 8b c2 48 8b f9 49 8b c8
+0x00007fff7d631759:   f3 aa 49 8b c1 5f c3 48 8b c1 4c 8b c9 4c 8d 15
+0x00007fff7d631769:   93 e8 fe ff 0f b6 d2 49 bb 01 01 01 01 01 01 01
+0x00007fff7d631779:   01 4c 0f af da 66 49 0f 6e c3 49 83 f8 0f 0f 87
+0x00007fff7d631789:   83 00 00 00 0f 1f 00 49 03 c8 47 8b 8c 82 20 4f
+0x00007fff7d631799:   01 00 4d 03 ca 41 ff e1 4c 89 59 f1 44 89 59 f9
+0x00007fff7d6317a9:   66 44 89 59 fd 44 88 59 ff c3 4c 89 59 f2 44 89
+0x00007fff7d6317b9:   59 fa 66 44 89 59 fe c3 66 66 66 66 66 66 66 0f
+0x00007fff7d6317c9:   1f 84 00 00 00 00 00 4c 89 59 f3 44 89 59 fb 44
+0x00007fff7d6317d9:   88 59 ff c3 0f 1f 00 4c 89 59 f4 44 89 59 fc c3
+0x00007fff7d6317e9:   4c 89 59 f5 66 44 89 59 fd 44 88 59 ff c3 4c 89
+0x00007fff7d6317f9:   59 f7 44 88 59 ff c3 4c 89 59 f6 66 44 89 59 fe
+0x00007fff7d631809:   c3 4c 89 59 f8 c3 90 66 0f 6c c0 49 83 f8 20 77
+0x00007fff7d631819:   0c f3 0f 7f 01 f3 42 0f 7f 44 01 f0 c3 83 3d eb
+0x00007fff7d631829:   67 00 00 03 0f 82 dd 01 00 00 4c 3b 05 e6 67 00
+0x00007fff7d631839:   00 76 16 4c 3b 05 e5 67 00 00 77 0d f6 05 b0 6b
+0x00007fff7d631849:   00 00 02 0f 85 fe fe ff ff c4 e3 7d 18 c0 01 4c 
+
+
+
+---------------  P R O C E S S  ---------------
+
+VM state: not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x0000000000000000, size: 0 MB, Compressed Oops mode: 32-bit
+
+CDS archive(s) mapped at: [0x0000000000000000-0x0000000000000000-0x0000000000000000), size 0, SharedBaseAddress: 0x0000000800000000, ArchiveRelocationMode: 1.
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 0, Narrow klass range: 0x0
+
+GC Precious Log:
+<Not initialized>
+
+Dll operation events (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes loaded (0 events):
+No events
+
+Classes unloaded (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+VM Operations (0 events):
+No events
+
+Memory protections (0 events):
+No events
+
+Nmethod flushes (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff7d5010000 - 0x00007ff7d501e000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\java.exe
+0x00007fff914f0000 - 0x00007fff916e8000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007fff8f610000 - 0x00007fff8f6cd000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007fff8eff0000 - 0x00007fff8f2e6000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007fff8ed00000 - 0x00007fff8ee00000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007fff7d620000 - 0x00007fff7d63d000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\VCRUNTIME140.dll
+0x00007fff80f40000 - 0x00007fff80f57000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\jli.dll
+0x00007fff8f730000 - 0x00007fff8f8cf000 	C:\WINDOWS\System32\USER32.dll
+0x00007fff7f560000 - 0x00007fff7f7fa000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.4355_none_60b8b9eb71f62e16\COMCTL32.dll
+0x00007fff8ee00000 - 0x00007fff8ee22000 	C:\WINDOWS\System32\win32u.dll
+0x00007fff8f570000 - 0x00007fff8f60e000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007fff90790000 - 0x00007fff907bb000 	C:\WINDOWS\System32\GDI32.dll
+0x00007fff8f380000 - 0x00007fff8f497000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007fff8ef50000 - 0x00007fff8efed000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007fff8f530000 - 0x00007fff8f562000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007fff7f9b0000 - 0x00007fff7f9bc000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\vcruntime140_1.dll
+0x00007fff6ad20000 - 0x00007fff6adad000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\msvcp140.dll
+0x00007fff30520000 - 0x00007fff31191000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\server\jvm.dll
+0x00007fff90d10000 - 0x00007fff90dc0000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007fff906f0000 - 0x00007fff90790000 	C:\WINDOWS\System32\sechost.dll
+0x00007fff908d0000 - 0x00007fff909f3000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007fff8f4f0000 - 0x00007fff8f517000 	C:\WINDOWS\System32\bcrypt.dll
+0x00007fff90110000 - 0x00007fff9017b000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007fff810b0000 - 0x00007fff810d7000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007fff82ac0000 - 0x00007fff82aca000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007fff8e0e0000 - 0x00007fff8e12b000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007fff8df50000 - 0x00007fff8df62000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007fff8ca30000 - 0x00007fff8ca42000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007fff73b50000 - 0x00007fff73b5a000 	C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\jimage.dll
+0x00007fff7cc30000 - 0x00007fff7ce14000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007fff6e980000 - 0x00007fff6e9b4000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007fff8f2f0000 - 0x00007fff8f372000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.4355_none_60b8b9eb71f62e16;C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin\server
+
+VM Arguments:
+jvm_args: -Xmx64m -Xms64m -Dorg.gradle.appname=gradlew 
+java_command: org.gradle.wrapper.GradleWrapperMain app:installDebug -PreactNativeDevServerPort=8081
+java_class_path (initial): E:\FYP2\Match-Mate\android\\gradle\wrapper\gradle-wrapper.jar
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     uint ConcGCThreads                            = 1                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 4                                         {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 67108864                                  {product} {command line}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 67108864                                  {product} {command line}
+   size_t MinHeapSize                              = 67108864                                  {product} {command line}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool UseCompressedClassPointers               = true                           {product lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                           {product lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\
+CLASSPATH=E:\FYP2\Match-Mate\android\\gradle\wrapper\gradle-wrapper.jar
+PATH=E:\FYP2\Match-Mate\node_modules\.bin;E:\FYP2\node_modules\.bin;E:\node_modules\.bin;C:\Users\Burhan\AppData\Roaming\npm\node_modules\npm\node_modules\@npmcli\run-script\lib\node-gyp-bin;C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin;C:\Python312\Scripts\;C:\Python312\;C:\Program Files\Python313\Scripts\;C:\Program Files\Python313\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\130\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\dotnet\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\130\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\140\Tools\Binn\;C:\Program Files\Microsoft SQL Server\140\Tools\Binn\;C:\Program Files\Microsoft SQL Server\140\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\150\DTS\Binn\;C:\Program Files\Azure Data Studio\bin;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;D:\PAF KIET\FYP humara\Git\cmd;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\src\flutter\bin;C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\\bin;C:\ProgramData\chocolatey\bin;C:\Program Files\Graphviz\bin;%LOCALAPPDATA%\Android\Sdk\platform-tools;C:\Users\Burhan\AppData\Local\Android\Sdk\platform-tools;C:\Users\Burhan\AppData\Local\Android\Sdk\emulator;C:\Users\Burhan\AppData\Local\Android\Sdk\tools;C:\Users\Burhan\AppData\Local\Android\Sdk\tools\bin;C:\Program Files\nodejs\;E:\ffmpeg\ffmpeg-master-latest-win64-gpl\bin;C:\Users\Burhan\AppData\Local\Programs\Python\Python310;C:\Users\Burhan\AppData\Local\Microsoft\WindowsApps;C:\Users\Burhan\.dotnet\tools;C:\Program Files\Azure Data Studio\bin;C:\Users\Burhan\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\Graphviz\bin;C:\Users\Burhan\AppData\Local\Android\Sdk\platform-tools;C:\Users\Burhan\AppData\Roaming\npm;;c:\Users\Burhan\.vscode\extensions\ms-python.debugpy-2025.8.0-win
+USERNAME=Burhan
+LANG=en_US.UTF-8
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 60 Stepping 3, GenuineIntel
+TMP=C:\Users\Burhan\AppData\Local\Temp
+TEMP=C:\Users\Burhan\AppData\Local\Temp
+
+
+
+Periodic native trim disabled
+
+
+---------------  S Y S T E M  ---------------
+
+OS:
+ Windows 10 , 64 bit Build 19041 (10.0.19041.3636)
+OS uptime: 24 days 0:10 hours
+
+CPU: total 4 (initial active 4) 
+Processor Information for the first 4 processors :
+  Max Mhz: 2901, Current Mhz: 2901, Mhz Limit: 2901
+
+Memory: 4k page, system-wide physical 11929M (5599M free)
+TotalPageFile size 15001M (AvailPageFile size 7426M)
+current process WorkingSet (physical memory assigned to process): 8M, peak: 8M
+current process commit charge ("private bytes"): 3M, peak: 3M
+
+vm_info: OpenJDK 64-Bit Server VM (17.0.13+11-LTS) for windows-amd64 JRE (17.0.13+11-LTS), built on Oct 11 2024 23:25:05 by "MicrosoftCorporation" with unknown MS VC++:1939
+
+END.
